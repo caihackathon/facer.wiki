@@ -5,5 +5,6 @@
 1. _cmdline_: `git clone <paste_clone_url_here> ` 
  * _example_: `git clone git@github.com:caihackathon/facer.git`
 5. As `git clone` retrieves the repository, you will see status messages printing
-1. cd into the new directory.  This directory is now a local git repository and all git commands will work here.
+1. cd into the new directory.  
+1. This new directory is now a local git repository and all git commands will work here.
 1. done
