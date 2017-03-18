@@ -1,2 +1,2 @@
-* [[How To Clone Github Repository]]
+* [[How To Clone a Github Repository]]
 
