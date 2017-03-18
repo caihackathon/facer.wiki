@@ -7,3 +7,4 @@
 1. To be able to use the abbreviated command: `git push`
   * `git config --global push.default simple`  this is a one time config step for your entire local repo
   * `git checkout <new_branch_name>`  to make your new_branch the currently checked out branch
+8. Now if you run `git push` it will push the currently checked out branch to same branch name on GitHub 
