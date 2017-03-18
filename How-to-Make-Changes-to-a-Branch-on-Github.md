@@ -1,6 +1,6 @@
 1. If you already have a local branch that is _tracking/associated with_ the remote branch, skip to step 2
   * `git branch -a ` to list all branches, local and remote.  Identify the remote branch you want to change.
-  * `git branch <local_branch_name> origin/<remote_branch_name>`  
+  * `git branch <local_branch_name> origin/<remote_branch_name>` to create a local branch that is tracking the remote branch.
   * `git branch`  will list all local branches -- you should see your new local branch
 2. `git checkout <local_branch_name>`  to make the branch you want to change the currently checked out branch
 1. Create new files and modify files as necessary
