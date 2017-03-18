@@ -1,4 +1,4 @@
-1. If you done already have a local branch that is _tracking/associated_ with the remote branch
+1. If you already have a local branch that is _tracking/associated_ with the remote branch
   * `git branch -a ` to list all branches, local and remote.  Identify the remote branch you want to change.
   * `git branch <local_branch_name> origin/<remote_branch_name>`  
   * `git branch`  will list all local branches -- you should see your new local branch
