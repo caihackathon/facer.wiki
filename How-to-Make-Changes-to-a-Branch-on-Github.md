@@ -4,7 +4,7 @@
   * `git branch`  will list all local branches -- you should see your new local branch
 2. `git checkout <local_branch_name>`  to make the branch you want to change the currently checked out branch
 1. Create new files and modify files as necessary
-1. `git add .`  or `git add <actual_file_name>` to make the new and modified files _tracked_
+1. `git add .`  or `git add <actual_file_name>` to stage the new and modified files.
 1. `git commit -m "message describing the modifications"` to commit the changes to the local branch
 1. At this point, your <local_branch_name> is committed. You could switch to a different branch and work on changes there -- without any confusion. But don't switch branches yet.
 1. `git push` to push your <local_branch_name> committed changes to GitHub 
