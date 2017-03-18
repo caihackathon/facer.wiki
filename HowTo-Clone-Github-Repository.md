@@ -3,5 +3,5 @@
 1. Copy-and-paste the Clone URL
 1. cmdline: git clone <paste_clone_url_here>  
  * example: git clone git@github.com:caihackathon/facer.git
-2. As git retrieves the repository, you will will status messages printing
+5. As git retrieves the repository, you will will status messages printing
 1. done
