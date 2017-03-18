@@ -1,2 +1,2 @@
-* [[Git Command Line]]
+* [[HowTo Clone Github Repository]]
 
