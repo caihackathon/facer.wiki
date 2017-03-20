@@ -1,4 +1,4 @@
-1. If you already have a local branch that is _tracking/associated with_ the remote branch that you want to change, skip to step 2
+1. If you already have a local branch that is _tracking/associated with_ the remote branch that you want to change, skip to step 2. Otherwise, do the following to create a local branch that tracks the Github branch:
   * `git branch -a ` to list all branches, local and remote.  Identify the remote branch you want to change.
   * `git branch <local_branch_name> origin/<remote_branch_name>` to create a local branch that is tracking the remote branch.
   * `git branch`  will list all local branches -- you should see your new local branch
